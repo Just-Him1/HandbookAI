@@ -4,6 +4,26 @@ A native Mac app that answers questions about PDF handbooks and shows you the pa
 
 Add a handbook, ask something like "What's the dress code?", and click a page number in the answer. The PDF opens beside the chat at that page, usually with the passage highlighted.
 
+## Download
+
+**[Download HandbookAI for Mac](https://github.com/Just-Him1/HandbookAI/releases/latest/download/HandbookAI.zip)** (Apple Silicon and Intel, macOS 14 or later)
+
+**Before you start:** [Claude Code](https://code.claude.com/docs/en/setup) must be installed and signed in with a paid Claude plan. HandbookAI uses it to answer your questions.
+
+1. Open the downloaded zip, then drag **HandbookAI** to your **Applications** folder.
+2. Open it the first time. Apple hasn't checked (notarized) this app, so macOS asks you to confirm:
+   - **macOS 14:** right-click the app, choose **Open**, then click **Open** again.
+   - **macOS 15 or later:** double-click the app and close the warning. Then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+3. Add a PDF handbook and ask a question. After the first time, the app opens normally.
+
+**Or let Claude Code install it.** Paste this into Claude Code:
+
+```text
+Install this: https://github.com/Just-Him1/HandbookAI (clone it and follow CLAUDE.md)
+```
+
+It builds the app on your Mac from the source code, so you don't get the warning in step 2. It needs Apple's free Command Line Tools, which it will help you install.
+
 ## Features
 
 - **Answers from your handbooks.** Claude is told to use only the documents you've ticked. You can ask follow-up questions, and stop or retry an answer.
@@ -48,7 +68,7 @@ You need:
 
 - macOS 14 or later
 - Apple's Command Line Tools (`xcode-select --install`); the full Xcode isn't needed
-- Claude Code 2.1.248 or later, signed in with a Claude plan
+- Claude Code 2.1.248 or later, signed in with a paid Claude plan
 
 ```bash
 git clone https://github.com/Just-Him1/HandbookAI.git
@@ -58,6 +78,8 @@ open HandbookAI.app
 ```
 
 Then add a PDF. No handbooks are included.
+
+`./release.sh` builds the version for Apple Silicon and Intel and zips it.
 
 To run the checks:
 

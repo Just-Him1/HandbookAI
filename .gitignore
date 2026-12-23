@@ -5,6 +5,7 @@
 # Build output
 .build/
 *.app/
+dist/
 *.dSYM/
 *.xcodeproj/
 DerivedData/
