@@ -1,0 +1,35 @@
+# Handbooks and other documents: never publish these
+*.pdf
+*.PDF
+
+# Build output
+.build/
+*.app/
+*.dSYM/
+*.xcodeproj/
+DerivedData/
+
+# Library, chat history and app data (normally kept in ~/Library/Application Support/HandbookAI)
+Chats/
+Documents/
+selection.json
+*.jsonl
+
+# Local settings and secrets
+.claude/
+.swiftpm/
+.vscode/
+.idea/
+xcuserdata/
+*.local.json
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# macOS and logs
+.DS_Store
+*.log
+*.crash
+*.ips
